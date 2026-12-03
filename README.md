@@ -21,8 +21,8 @@ As a Junior Business Intelligence Analyst at AnalystLab Africa Consulting, the o
 ## 🗂️ Repository Structure
 
 ```
-├── Global_Superstore_Dashboard.pbix     # Power BI project file (data model, measures, report pages)
-├── Dashboard_Export.pdf                 # Static export of the dashboard (both pages)
+├── Global Superstore — Executive Sales Dashboard.pdf.pbix  # Power BI project file (data model, measures, report pages)
+├── Global Superstore — Executive Sales Dashboard.pdf  # Static export of the dashboard (both pages)
 ├── BI_Overview_Report.pdf               # Business Intelligence Overview Report (Part 1)
 ├── Executive_Summary_Report.pdf         # Full executive summary: KPIs, insights, risks, recommendations
 └── README.md
@@ -74,7 +74,7 @@ Full details, dashboard screenshots, and interpretation are available in `Execut
 ## ▶️ How to Open
 
 1. Install [Power BI Desktop](https://www.microsoft.com/en-us/power-platform/products/power-bi/downloads) (Windows).
-2. Open `Global_Superstore_Dashboard.pbix`.
+2. Open `Global Superstore — Executive Sales Dashboard.pdf.pbix`.
 3. If prompted, refresh the data source connection to your local copy of the [Global Superstore Dataset](https://www.kaggle.com/datasets/apoorvaappz/global-super-store-dataset).
 
 ## 👤 Author
